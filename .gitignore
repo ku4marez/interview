@@ -1,0 +1,47 @@
+# IntelliJ IDEA specific files
+.idea/
+*.iml
+*.iws
+
+# Ignore build output directories
+out/
+target/
+build/
+
+# Ignore Maven/Gradle specific files
+*.class
+*.jar
+*.war
+*.ear
+*.log
+*.tmp
+*.swp
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore dependency directories
+node_modules/
+vendor/
+
+# Ignore JDK-specific files
+hs_err_pid*
+
+# Ignore compiled Python files (optional, if any Python scripts exist)
+__pycache__/
+*.pyc
+
+# Exclude .env files containing sensitive information
+.env
+
+# Ignore IDE-specific files (other IDEs)
+.vscode/
+/.idea/inspectionProfiles/
+/.idea/.gitignore
+/.idea/aws.xml
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/vcs.xml
+/.idea/workspace.xml
